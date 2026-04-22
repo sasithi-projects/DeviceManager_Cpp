@@ -1,0 +1,12 @@
+﻿  AirConditioner.cpp
+  Device.cpp
+  DoorLock.cpp
+  Projector.cpp
+  RoomLighting.cpp
+  SecurityCamera.cpp
+  SmartCampusSystem.cpp
+  SystemManager.cpp
+C:\Users\User\Documents\UCLAN year 2\sem1\programming\smartcampus_test\SmartCampusSystem\SystemManager.cpp(25,10): warning C4101: 'extra': unreferenced local variable
+C:\Users\User\Documents\UCLAN year 2\sem1\programming\smartcampus_test\SmartCampusSystem\SystemManager.cpp(1016,17): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Generating Code...
+  SmartCampusSystem.vcxproj -> C:\Users\User\Documents\UCLAN year 2\sem1\programming\smartcampus_test\x64\Debug\SmartCampusSystem.exe
